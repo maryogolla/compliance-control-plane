@@ -1,0 +1,7 @@
+review_cycle,max_days
+Monthly,31
+Quarterly,92
+SemiAnnual,184
+Annual,366
+OnChange,9999
+PerCampaign,9999
